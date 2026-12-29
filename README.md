@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/hero-light-still.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/hero-dark-still.webp">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/hero-light.webp">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/hero-light-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/hero-dark-still.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/hero-light.webp">
   <img src="./assets/hero-dark.webp" width="100%" alt="An ordinary README shatters, a black hole opens behind the page, and the name Yassine Echadani flies out of it">
 </picture>
 
@@ -12,7 +12,7 @@ I'm a **PHP Developer at Africa System Information Consulting (ASIC)** and a **S
 ## Projects
 
 <a href="https://oky-webcraft.vercel.app/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/oky-webcraft-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/oky-webcraft-still.webp">
   <img src="./assets/oky-webcraft.webp" width="100%" alt="OKY WebCraft">
 </picture></a>
 
@@ -22,7 +22,7 @@ A digital agency showcase with smooth animations and a responsive design. Built 
 <br>
 
 <a href="https://github.com/echadaniYassine/project6"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/school-management-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/school-management-still.webp">
   <img src="./assets/school-management.webp" width="100%" alt="School Management">
 </picture></a>
 
@@ -32,7 +32,7 @@ A platform for enrollment, courses, performance, and attendance. Built with Reac
 <br>
 
 <a href="https://github.com/echadaniYassine/project2"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/trone-game-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/trone-game-still.webp">
   <img src="./assets/trone-game.webp" width="100%" alt="Trone Game">
 </picture></a>
 
@@ -42,7 +42,7 @@ A real-time multiplayer gaming platform. Built with React, Socket.io, WebRTC, Fi
 <br>
 
 <a href="https://github.com/echadaniYassine/project4"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/trendify-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/trendify-still.webp">
   <img src="./assets/trendify.webp" width="100%" alt="Trendify">
 </picture></a>
 
@@ -54,7 +54,7 @@ An e-commerce app with real-time product management. Built with React, Express, 
 ## Tech stack
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/tech-stack-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/2c150b52391475696c0677f9e4b2c1b83d8fa3f7/assets/tech-stack-still.webp">
   <img src="./assets/tech-stack.webp" width="100%" alt="Java, Spring, PHP, Laravel, JavaScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Tailwind, WordPress, Git, HTML, CSS">
 </picture>
 
