@@ -23,17 +23,17 @@ A platform for enrollment, courses, performance, and attendance. Built with Reac
 
 <br>
 
-<a href="https://trone-game.vercel.app/"><img src="./assets/trone-game.svg" width="100%" alt="Trone Game"></a>
+<a href="https://github.com/echadaniYassine/project2"><img src="./assets/trone-game.svg" width="100%" alt="Trone Game"></a>
 
 A real-time multiplayer gaming platform. Built with React, Socket.io, WebRTC, Firebase.<br>
-**[Open the live site](https://trone-game.vercel.app/)** &nbsp;&nbsp; **[Read the code](https://github.com/echadaniYassine/project2)**
+**[Read the code](https://github.com/echadaniYassine/project2)**
 
 <br>
 
-<a href="https://trendify-frontend-nine.vercel.app/"><img src="./assets/trendify.svg" width="100%" alt="Trendify"></a>
+<a href="https://github.com/echadaniYassine/project4"><img src="./assets/trendify.svg" width="100%" alt="Trendify"></a>
 
 An e-commerce app with real-time product management. Built with React, Express, MongoDB, Node.js.<br>
-**[Open the live site](https://trendify-frontend-nine.vercel.app/)** &nbsp;&nbsp; **[Read the code](https://github.com/echadaniYassine/project4)**
+**[Read the code](https://github.com/echadaniYassine/project4)**
 
 <br>
 
@@ -47,9 +47,6 @@ An e-commerce app with real-time product management. Built with React, Express, 
 ## GitHub activity
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=echadaniYassine&show_icons=true&hide_border=true&bg_color=070B24&title_color=FFB400&text_color=FFF3DC&icon_color=00A878" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=echadaniYassine&layout=compact&hide_border=true&bg_color=070B24&title_color=FFB400&text_color=FFF3DC" alt="Top languages">
 
 <img src="https://streak-stats.demolab.com/?user=echadaniYassine&background=070B24&ring=FFB400&fire=E8364F&currStreakNum=FFF3DC&sideNums=FFF3DC&currStreakLabel=FFB400&sideLabels=8EA2FF&dates=FFF3DC&hide_border=true" alt="Contribution streak">
 
