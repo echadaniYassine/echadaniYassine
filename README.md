@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/467b96a5808187487cf71257f9ee631c817ef878/assets/hero-mobile.svg">
   <img src="./assets/hero.svg" width="100%" alt="Yassine Echadani">
 </picture>
 
@@ -40,7 +40,7 @@ An e-commerce app with real-time product management. Built with React, Express, 
 ## Tech stack
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/467b96a5808187487cf71257f9ee631c817ef878/assets/stack-mobile.svg">
   <img src="./assets/stack.svg" width="100%" alt="Java, Spring, PHP, Laravel, JavaScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Tailwind, WordPress, Git, HTML, CSS">
 </picture>
 
