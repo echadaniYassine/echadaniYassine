@@ -1,6 +1,8 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/467b96a5808187487cf71257f9ee631c817ef878/assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="Yassine Echadani">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/hero-light-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/hero-dark-still.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/hero-light.webp">
+  <img src="./assets/hero-dark.webp" width="100%" alt="An ordinary README shatters, a black hole opens behind the page, and the name Yassine Echadani flies out of it">
 </picture>
 
 I'm a **PHP Developer at Africa System Information Consulting (ASIC)** and a **Software Engineering student at HighTech Rabat**, based in Témara, Morocco. I design, build, and maintain information systems with a full-stack approach, from back-end logic to the interface. Right now that means systems with an **HMVC** architecture: modular, maintainable, and clearly organized.
@@ -9,28 +11,40 @@ I'm a **PHP Developer at Africa System Information Consulting (ASIC)** and a **S
 
 ## Projects
 
-<a href="https://oky-webcraft.vercel.app/"><img src="./assets/oky-webcraft.svg" width="100%" alt="OKY WebCraft"></a>
+<a href="https://oky-webcraft.vercel.app/"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/oky-webcraft-still.webp">
+  <img src="./assets/oky-webcraft.webp" width="100%" alt="OKY WebCraft">
+</picture></a>
 
 A digital agency showcase with smooth animations and a responsive design. Built with React, CSS3, I18n, Framer Motion.<br>
 **[Open the live site](https://oky-webcraft.vercel.app/)** &nbsp;&nbsp; **[Read the code](https://github.com/echadaniYassine/project1)**
 
 <br>
 
-<a href="https://github.com/echadaniYassine/project6"><img src="./assets/school-management.svg" width="100%" alt="School Management"></a>
+<a href="https://github.com/echadaniYassine/project6"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/school-management-still.webp">
+  <img src="./assets/school-management.webp" width="100%" alt="School Management">
+</picture></a>
 
 A platform for enrollment, courses, performance, and attendance. Built with React, Laravel, MySQL, Tailwind.<br>
 **[Read the code](https://github.com/echadaniYassine/project6)**
 
 <br>
 
-<a href="https://github.com/echadaniYassine/project2"><img src="./assets/trone-game.svg" width="100%" alt="Trone Game"></a>
+<a href="https://github.com/echadaniYassine/project2"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/trone-game-still.webp">
+  <img src="./assets/trone-game.webp" width="100%" alt="Trone Game">
+</picture></a>
 
 A real-time multiplayer gaming platform. Built with React, Socket.io, WebRTC, Firebase.<br>
 **[Read the code](https://github.com/echadaniYassine/project2)**
 
 <br>
 
-<a href="https://github.com/echadaniYassine/project4"><img src="./assets/trendify.svg" width="100%" alt="Trendify"></a>
+<a href="https://github.com/echadaniYassine/project4"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/trendify-still.webp">
+  <img src="./assets/trendify.webp" width="100%" alt="Trendify">
+</picture></a>
 
 An e-commerce app with real-time product management. Built with React, Express, MongoDB, Node.js.<br>
 **[Read the code](https://github.com/echadaniYassine/project4)**
@@ -40,16 +54,16 @@ An e-commerce app with real-time product management. Built with React, Express, 
 ## Tech stack
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/467b96a5808187487cf71257f9ee631c817ef878/assets/stack-mobile.svg">
-  <img src="./assets/stack.svg" width="100%" alt="Java, Spring, PHP, Laravel, JavaScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Tailwind, WordPress, Git, HTML, CSS">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/echadaniYassine/echadaniYassine/3a82e226d6b7bcf6d062bcb2cdb7566f4072bd9b/assets/tech-stack-still.webp">
+  <img src="./assets/tech-stack.webp" width="100%" alt="Java, Spring, PHP, Laravel, JavaScript, React, Next.js, Node.js, Express, MongoDB, MySQL, Tailwind, WordPress, Git, HTML, CSS">
 </picture>
 
 ## GitHub activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=echadaniYassine&background=070B24&ring=FFB400&fire=E8364F&currStreakNum=FFF3DC&sideNums=FFF3DC&currStreakLabel=FFB400&sideLabels=8EA2FF&dates=FFF3DC&hide_border=true" alt="Contribution streak">
+<img src="https://streak-stats.demolab.com/?user=echadaniYassine&background=0D1117&ring=FF8A3A&fire=E8364F&currStreakNum=FFF3DC&sideNums=FFF3DC&currStreakLabel=FF8A3A&sideLabels=FF8A3A&dates=FFF3DC&hide_border=true" alt="Contribution streak">
 
-<img src="https://komarev.com/ghpvc/?username=echadaniYassine&label=Profile+views&color=2447FF&style=for-the-badge" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=echadaniYassine&label=Profile+views&color=FF8A3A&style=for-the-badge" alt="Profile views">
 
 </div>
